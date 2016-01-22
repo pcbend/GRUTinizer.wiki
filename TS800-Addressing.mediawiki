@@ -1,7 +1,7 @@
 
 
-|Device Name|            System | SubSytem   | SubSubSystem | Channel
-|All bits |     0xff |     ff     |    ff          |   ff
+|Device Name|            System | SubSytem   | SubSubSystem | Channel |
+|All bits |     0xff |     ff     |    ff          |   ff |
  
 |Ion Chamber |  0x58 |     00     |    00          |   00-15
 
