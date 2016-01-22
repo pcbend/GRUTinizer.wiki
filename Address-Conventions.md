@@ -1,1 +1,1 @@
-* [[TS800 Addresses | TS800 Addresses]]
+* [[TS800 Addressing | TS800 Addressing]]
