@@ -33,6 +33,21 @@ To take advantage of these features all one has to do is start GRSISort!  They a
 | **S**  | Remove peak values. |
 | **l**  | Toggle y-axis linear. |
 
+
+## GH2I Commands
+|  Key  | Action |
+|:------|:------|
+|        | All normal root commands/interactions.|
+| middle-click | Select the current pad, current pad is outlined by a red border. |
+| **e**  | Expand the x-axis range between the two markers.|
+| **g**  | Create a TCuG on the canvas, name scheme is _cut# where # is tracked from the start of the program.|
+| **o**  | Unzoom the entire histogram, x and y.|
+| **x**  | Make and display a total projection of the x-axis.|
+| **X**  | Make and display a one bin projection of the x-axis, arrow up/down will cycle through all bins.|
+| **y**  | Make and display a total projection of the y-axis.|
+| **Y**  | Make and display a one bin projection of the y-axis, arrow up/down will cycle through all bins.|
+
+
 ## TGraph/TGraphErrors Commands
 |  Key  | Action |:
 |:------|:------|
