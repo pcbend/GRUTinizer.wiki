@@ -25,7 +25,7 @@ To take advantage of these features all one has to do is start GRSISort!  They a
 | **E**  | Bring up dialogue box used to set desired x-axis range.|
 | **o**  | Unzoom the entire histogram.|
 | **Arrow Left/Right** |  When zoomed in, mover the display region to the left/right by one half of the region currently displayed.|
-| **Arrow Up/Down** |  Quickly display the next histogram stored in memory, especially useful when gating to go back and forth between gates and the total projection.|
+| **Arrow Up/Down** |  Quickly display the next histogram stored in memory, especially useful when gating to go back and forth between gates and the total projection. (currently only available in GH1D)  |
 | **f**  | Ryan D's TPeak Fit (proper skewd gaus for gamma-rays with automatic bg) with minimum output. |  
 | **g**  | Gaus fit with linear background, displays results of the fit **RESULTS STILL NEED TO BE VERIFIED** |
 | **i**  | Raw integral of counts between the two markers |
