@@ -1,5 +1,17 @@
-Step 1 - obtaining an inverse map file.
+**Obtaining an Inverse Map File:**
 
-To get an inverse map go to this website : http://maps.nscl.msu.edu/~s800maps/
+The first step is obtaining a barney of the run you are interested in. The barney contains information that is needed to generate the inverse map file. The list of barneys lives [here](https://groups.nscl.msu.edu/a1900/archive/barney/list_savesets.php?dir=BeamLines/I%20Line). Follow that link, and find a barney that was created during your run of interest. 
 
-List of barneys lives  : https://groups.nscl.msu.edu/a1900/archive/barney/list_savesets.php?dir=BeamLines/I%20Line
+To get an inverse map go to this [website](http://maps.nscl.msu.edu/~s800maps/). The first 4 inputs are the current (in Amps) for the 2 (quads ? and dipoles?). You can find these values in your barney file by searching "Segment 8" and they are the 4 values immediately under that heading.
+
+The next box that need to be filled out is the magnetic rigidity. This value is taken from the top of the barney file, and is next to "Seg 8:".
+
+Once you have this you (should) have everything you need from the barney.  You fill in the rest of the form with the pertinent information, and hit submit. The inverse map file will be sent to you within several minutes.
+
+**Using an Inverse Map File:**
+
+To use your new inverse map file, simply add it to your list of arguments when you open a new session of grutinizer.
+
+**NOTE on Inverse Maps:**
+
+You can use one inverse map file for multiple residue nuclei for the purpose of doppler shift corrections when performing analysis. You can also make a separate inverse map file for each nucleus, the choice is yours.
