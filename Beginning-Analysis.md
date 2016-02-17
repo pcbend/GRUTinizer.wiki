@@ -15,4 +15,4 @@ These are sort of running notes that I (JAB) am making on stuff that needs to be
    * You want to look at your **GATED** GRETINA doppler corrected energy (with your inverse map correction) as a function of: 
       * Theta
       * Phi
-      * Beta
+      * Beta (If you want. This will help you check if your beta value is in fact correct)
