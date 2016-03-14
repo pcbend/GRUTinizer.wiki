@@ -11,6 +11,5 @@ The slope and offset the CRDC_X values are always the same:
 To get the Y values you must use the known values from the map pdf above and correlate them to the values you see in your map run file.
 
 Notable points on the map pdf:
-{|
-|a | b | b
-|}
+
+| Hole Number | Local Position | Centered Position | 
