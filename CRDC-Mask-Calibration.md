@@ -41,3 +41,5 @@ Notable points on the map pdf:
 |  |  |  |
  
 If you need more points for your fit you can determine the conversion between coordinate systems given the above table and us the map pdf to get the relevant values.
+
+To obtain your slope and offset values simply get the raw values of all of the points you see and compare them to the values in mm listed above (or obtained from the map pdf). Then perform a linear fit, and input your values into your .val file.
