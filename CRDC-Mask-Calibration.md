@@ -46,6 +46,10 @@ To obtain your slope and offset values simply get the raw values of all of the p
 
 **NOTE** The CRDC1_Y_OFFSET is _**NOT!!**_ taken from the linear fit described above. To get this value sort the run immediately after the mask run and look at the CRDCY value (through CRDC(0/1)->GetNonDispersiveY() in GRUTinizer) and take the offset from zero.
 
-The final part of this calibration is to determine if the calibration drifts throughout the experiment. If this happens it means that it is something changing with the detector (aka the drift time for the electrons has changed). The way to correct for this is with a _**SLOPE**_ correction. This needs to be performed on a run by run basis, and the correction factor in the _.val_ file is given by
+The final part of this calibration is to determine if the calibration drifts throughout the experiment. If this happens it means that it is something changing with the detector (aka the drift time for the electrons has changed). The way to correct for this is with a _**SLOPE**_ correction. This needs to be performed on a run by run basis, and the way this is achieved is simply by changing the CRDC#_Y_SLOPE for the run in your _.val_ file.
 
-CRDC#_GLOB_Y_SLOPE
+The result is the final calibration is AWLAYS of the form:
+m*x+b 
+
+where m = CRDC#_Y_SLOPE
+and   b = CRDC#_Y_OFFSET
