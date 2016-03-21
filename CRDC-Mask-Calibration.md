@@ -8,7 +8,7 @@ The slope and offset the CRDC_X values are always the same:
   * CRDC#_X_SLOPE = 2.54
   * CRDC#_X_OFFSET = -281.94
 
-To get the Y values you must use the known values from the map pdf above and correlate them to the values you see in your map run file.
+To get the initial slope Y values you must use the known values from the map pdf above and correlate them to the values you see in your map run file.
 
 Notable points on the map pdf:
 
@@ -42,4 +42,10 @@ Notable points on the map pdf:
  
 If you need more points for your fit you can determine the conversion between coordinate systems given the above table and us the map pdf to get the relevant values.
 
-To obtain your slope and offset values simply get the raw values of all of the points you see and compare them to the values in mm listed above (or obtained from the map pdf). Then perform a linear fit, and input your values into your .val file.
+To obtain your slope and offset values simply get the raw values of all of the points you see from your mask calibration runs and compare them to the values in mm listed above (or obtained from the map pdf). Next perform a linear fit and take the slope of your linear fit and use if for your CRDC1_Y_SLOPE value in your _.val_ file.
+
+**NOTE** The CRDC1_Y_OFFSET is _**NOT!!**_ taken from the linear fit described above. To get this value sort the run immediately after the mask run and look at the CRDCY value (through CRDC(0/1)->GetNonDispersiveY() in GRUTinizer) and take the offset from zero.
+
+The final part of this calibration is to determine if the calibration drifts throughout the experiment. If this happens it means that it is something changing with the detector (aka the drift time for the electrons has changed). The way to correct for this is with a _**SLOPE**_ correction. This needs to be performed on a run by run basis, and the correction factor in the _.val_ file is given by
+
+CRDC#_GLOB_Y_SLOPE
