@@ -6,9 +6,9 @@
 
 In addition to the many libraries in TGRUTAnalysis to make analysis easier, GRUTinizer also takes control of some of the behind the scene functions of ROOT to make gamma-ray analysis a bit easier. 
 
-To take advantage of these features all one has to do is start GRSISort!  They are implemented when examining and natural root classes, whether the where draw from a tree, made fresh or load from a file.
+To take advantage of these features all one has to do is start GRUTinizer!  They are implemented when examining and natural root classes, whether the where draw from a tree, made fresh or load from a file.
  
-  * **GVlobalFunctions** <br>
+  * **GlobalFunctions** <br>
     
   * **GCanvas** <br>  The most notable difference, is the replacement of the TCanvas with GCanvas.  This replacement is done naturally - no changes from either existing ROOT scripts or GRUTinizer scripts are needed to take advantage of the GCanvas default behavior.  
 
