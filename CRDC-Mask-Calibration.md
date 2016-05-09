@@ -44,7 +44,10 @@ If you need more points for your fit you can determine the conversion between co
 
 To obtain your slope and offset values simply get the raw values of all of the points you see from your mask calibration runs and compare them to the values in mm listed above (or obtained from the map pdf). Next perform a linear fit and take the slope of your linear fit and use if for your CRDC1_Y_SLOPE value in your _.val_ file.
 
-**NOTE** The CRDC1_Y_OFFSET is _**NOT!!**_ taken from the linear fit described above. To get this value sort the run immediately after the mask run and look at the CRDCY value (through CRDC(0/1)->GetNonDispersiveY() in GRUTinizer) and take the offset from zero.
+**NOTE** The CRDC1_Y_OFFSET is _**NOT!!**_ taken from the linear fit described above. To get this value sort the run immediately after the mask run and look at the CRDCY value (through CRDC(0/1)->GetNonDispersiveY() in GRUTinizer) and take the negative of this value to be the offset from zero.
+
+There are some marcro files available in the util directory that will make this more convenient if you wish. In the macro "CheckUnCalCRDCY.C" there are # functions. They are listed below, with a brief outline of how to use them and what they can do to make your life easier.
+  * 
 
 The final part of this calibration is to determine if the calibration drifts throughout the experiment. If this happens it means that it is something changing with the detector (aka the drift time for the electrons has changed). The way to correct for this is with a _**SLOPE**_ correction. This needs to be performed on a run by run basis, and the way this is achieved is simply by changing the CRDC#_Y_SLOPE for the run in your _.val_ file.
 
