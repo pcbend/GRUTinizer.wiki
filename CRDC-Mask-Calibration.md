@@ -46,8 +46,9 @@ To obtain your slope and offset values simply get the raw values of all of the p
 
 **NOTE** The CRDC1_Y_OFFSET is _**NOT!!**_ taken from the linear fit described above. To get this value sort the run immediately after the mask run and look at the CRDCY value (through CRDC(0/1)->GetNonDispersiveY() in GRUTinizer) and take the negative of this value to be the offset from zero.
 
-There are some marcro files available in the util directory that will make this more convenient if you wish. In the macro "CheckUnCalCRDCY.C" there are # functions. They are listed below, with a brief outline of how to use them and what they can do to make your life easier.
-  * 
+There are some marcro files available in the util directory that will make this more convenient if you wish. In the macro "CheckUnCalCRDCY.C" there are # functions. **NOTE** For the functions in this macro to be useful you must have a histogram file with the correct histogram names. Currently, these histogram files with good names are created from "MakeHistos_e15040_Mask.cxx". The relevant functions are listed below, with a brief outline of how to use them and what they can do to make your life easier.
+  * CheckUnShiftedCRDCY(low,high) -> This function does as its name suggests. It is best used when you have made a histogram file out of the run immediately after your CRDC Mask runs. In this case you have your slope set from your linear fit, and your offset is set to 0 for the Y values. The X values are set. This function will take the 1D projection of histograms that are titled "CRDC#_Y_vs_S800Timestamp". It will then fit these 1D projections, and get the centroid of the fit. All of the relevant histograms are displayed (so you can tell if your fit is good) and if everything is ok you now have the values you need for your CRDCY offsets.
+  * CheckCalibratedCRDCY(low,high) ->
 
 The final part of this calibration is to determine if the calibration drifts throughout the experiment. If this happens it means that it is something changing with the detector (aka the drift time for the electrons has changed). The way to correct for this is with a _**SLOPE**_ correction. This needs to be performed on a run by run basis, and the way this is achieved is simply by changing the CRDC#_Y_SLOPE for the run in your _.val_ file.
 
