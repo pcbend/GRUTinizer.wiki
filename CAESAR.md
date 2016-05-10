@@ -8,7 +8,7 @@ Things that need to be included:
 * Doppler correction explained
 * General information on array (number of detectors, expected efficiency/resolutions, etc.)
 * Sample outline of an analysis for Coulex for an S800/CAESAR experiment
-
+* Samples of .cal/.val files and MakeHistos sample
 Things to Include in Analysis Outline: 
 * CRDC Mask Calibration and run-by-run Y-Drift Correction
 * Time of flight correction for angle and position in the focal plane
