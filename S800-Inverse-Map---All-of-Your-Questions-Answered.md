@@ -16,14 +16,14 @@ The calculation works as follows. If you want to perform a first order calculati
 
 | I  | COEFFICIENT | ORDER | EXPONENTS |
 |:------|:------|:------|:------|
-|  1 | C1_1 | 1 | (0,50) |
-|  2 | C2_1 | 1 | (0,25) |
-|  3 | C1_2 | 2 | a |
-|  4 | C2_2 | 2 | (0,-25) |
-|  5 | C3_2 | 2 | (0,-50) |
-|  6 | C4_2 | 2 |
-|  7 | C5_2 | 2 | (45,30) |
-|  8 | C6_2 | 2 | (45,20) |
+|  1 | C1_1 | 1 | 1 0  0 0  0 0 |
+|  2 | C2_1 | 1 | 0 1  0 0  0 0 |
+|  3 | C1_2 | 2 |  |
+|  4 | C2_2 | 2 |  |
+|  5 | C3_2 | 2 |  |
+|  6 | C4_2 | 2 |  |
+|  7 | C5_2 | 2 |  |
+|  8 | C6_2 | 2 |  |
 
 **Obtaining an Inverse Map File:**
 
