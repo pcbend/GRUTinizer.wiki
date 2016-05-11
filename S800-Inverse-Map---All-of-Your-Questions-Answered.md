@@ -12,7 +12,7 @@ Each of the four blocks corresponds to the information you need to calculate one
   * Block 3 -> Calculates BTA (in units of radians)
   * Block 4 -> Calculates DTA (in units of 
 
-The calculation works as follows. If you want to perform a first order calculation you need to only use the columns in the blocks that have a "1" in the order column. As an example lets assume the beginning of our map looks like this
+The calculation works as follows. As an example lets assume the beginning of our map looks like this (where the dashes are not minus signs, they are just there to separate values nicely)
 
 | I  | COEFFICIENT | ORDER | EXPONENTS |
 |:------|:------|:------|:------|
@@ -24,6 +24,15 @@ The calculation works as follows. If you want to perform a first order calculati
 |  6 | C4_2 | 2 | 0 0 - 2 0 - 0 0 |
 |  7 | C5_2 | 2 | 0 0 - 1 1 - 0 0 |
 |  8 | C6_2 | 2 | 0 0 - 0 2 - 0 0 |
+
+If you want to perform a first order calculation you need to only use the columns in the blocks that have a "1" in the order column. The calculation would look like this:
+Whatever_TA = C1_1*(-XFP)^1+C2_1*(-AFP)^1
+
+The second order calculation would look like:
+Whatever_TA = FirstOrderCalc + C1_2*(-XFP)^2 + C2_2*(-XFP)*(-AFP) + C3_2*(-AFP^2 + C4_2*(YFP)^2 + C5_2*(YFP)*(BFP) + C6_2*(BFP)^2
+
+And to higher order you continue in this fashion.
+
 
 **Obtaining an Inverse Map File:**
 
