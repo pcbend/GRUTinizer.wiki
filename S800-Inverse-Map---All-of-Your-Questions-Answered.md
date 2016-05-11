@@ -26,9 +26,11 @@ The calculation works as follows. As an example lets assume the beginning of our
 |  8 | C6_2 | 2 | 0 0 - 0 2 - 0 0 |
 
 If you want to perform a first order calculation you need to only use the columns in the blocks that have a "1" in the order column. The calculation would look like this:
+
 Whatever_TA = C1_1*(-XFP)^1+C2_1*(-AFP)^1
 
 The second order calculation would look like:
+
 Whatever_TA = FirstOrderCalc + C1_2*(-XFP)^2 + C2_2*(-XFP)*(-AFP) + C3_2*(-AFP^2 + C4_2*(YFP)^2 + C5_2*(YFP)*(BFP) + C6_2*(BFP)^2
 
 And to higher order you continue in this fashion.
