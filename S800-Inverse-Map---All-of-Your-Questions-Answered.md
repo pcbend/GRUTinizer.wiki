@@ -1,3 +1,12 @@
+** General Notes On Inverse Map File **
+
+The inverse map file is ordered into 4 blocks, with one file header that is only displayed once. The file header contains the Brho, the Mass and Charge of the nuclei you requested the map for, and the expeirment number. After that the four blocks each have 9 columns. 
+  * The first column is just a counter, and is under the heading I
+  * The second column is the coefficient. 
+  * The third column is the order.
+  * The remaining columns are the exponents.
+
+The way the calculation works is as follows 
 **Obtaining an Inverse Map File:**
 
 The first step is obtaining a barney of the run you are interested in. The barney contains information that is needed to generate the inverse map file. The list of barneys lives [here](https://groups.nscl.msu.edu/a1900/archive/barney/list_savesets.php?dir=BeamLines/I%20Line). Follow that link, and find a barney that was created during your run of interest. 
