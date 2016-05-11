@@ -14,6 +14,20 @@ Each of the four blocks corresponds to the information you need to calculate one
 
 The calculation works as follows. If you want to perform a first order calculation you need to only use the columns in the blocks that have a "1" in the order column. As an example lets assume the beginning of our map looks like this
 
+|  Hole Number  | Local Position [inches] | Centered Position [inches] | Centered Position [mm] |
+|:------|:------|:------|:------|
+|  29 | (12.3015,8.886) | (0,1.9685) | (0,50) |
+|  61 | (12.3015,7.9018) | (0,0.9843) | (0,25) |
+|  **36** | **(12.3015,6.9175)** | **(0,0)** | a |
+|  62 | (12.3015,5.9332) | (0,-0.9843) | (0,-25) |
+|  46 | (12.3015,4.9490) | (0,-1.9685) | (0,-50) |
+|  |  |  |
+|  58 | (14.0742,8.0986) | (1.7727,1.1811) | (45,30) |
+|  59 | (14.0742,7.7049) | (1.7727,0.7874) | (45,20) |
+|  60 | (14.0742,7.3112) | (1.7727,0.3937) | (45,10) |
+| **37** | **(14.0742,6.9175)** | **(1.7727,0)** | (45,0) |
+|  |  |  |
+
 **Obtaining an Inverse Map File:**
 
 The first step is obtaining a barney of the run you are interested in. The barney contains information that is needed to generate the inverse map file. The list of barneys lives [here](https://groups.nscl.msu.edu/a1900/archive/barney/list_savesets.php?dir=BeamLines/I%20Line). Follow that link, and find a barney that was created during your run of interest. 
