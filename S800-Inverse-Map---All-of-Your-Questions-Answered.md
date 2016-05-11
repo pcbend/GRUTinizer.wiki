@@ -1,4 +1,4 @@
-** General Notes On Inverse Map File **
+**General Notes On Inverse Map File**
 
 The inverse map file is ordered into 4 blocks, with one file header that is only displayed once. The file header contains the Brho, the Mass and Charge of the nuclei you requested the map for, and the experiment number. After that the four blocks each have 9 columns. 
   * The first column is just a counter, and is under the heading I
