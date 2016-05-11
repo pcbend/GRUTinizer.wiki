@@ -12,7 +12,7 @@ Each of the four blocks corresponds to the information you need to calculate one
   * Block 3 -> Calculates BTA (in units of radians)
   * Block 4 -> Calculates DTA (in units of 
 
-The calculation works as follows. If you want to per
+The calculation works as follows. If you want to perform a first order calculation you need to only use the columns in the blocks that have a "1" in the order column. As an example lets assume the beginning of our map looks like this
 
 **Obtaining an Inverse Map File:**
 
