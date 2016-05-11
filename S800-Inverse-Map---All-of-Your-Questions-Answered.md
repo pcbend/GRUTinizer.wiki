@@ -1,12 +1,19 @@
 ** General Notes On Inverse Map File **
 
-The inverse map file is ordered into 4 blocks, with one file header that is only displayed once. The file header contains the Brho, the Mass and Charge of the nuclei you requested the map for, and the expeirment number. After that the four blocks each have 9 columns. 
+The inverse map file is ordered into 4 blocks, with one file header that is only displayed once. The file header contains the Brho, the Mass and Charge of the nuclei you requested the map for, and the experiment number. After that the four blocks each have 9 columns. 
   * The first column is just a counter, and is under the heading I
   * The second column is the coefficient. 
   * The third column is the order.
-  * The remaining columns are the exponents.
+  * The remaining columns are the exponents used for the respective input parameter when performing the calculation. The first exponent column corresponds to (-X position in the focal plane from CRDC1) in METERS! The second corresponds to (-AFP (dispersive angle in focal plane)) in RADIANS. The third corresponds to (Y position in the focal plane) in Meters, while the forth corresponds to BFP (non dispersive angle in the focal plane) in radians.
 
-The way the calculation works is as follows 
+Each of the four blocks corresponds to the information you need to calculate one value (ata,bta,yta,dta). The correlation is:
+  * Block 1 -> Calculates ATA (in units of radians)
+  * Block 2 -> Calculates YTA (in units of 
+  * Block 3 -> Calculates BTA (in units of radians)
+  * Block 4 -> Calculates DTA (in units of 
+
+The calculation works as follows. If you want to per
+
 **Obtaining an Inverse Map File:**
 
 The first step is obtaining a barney of the run you are interested in. The barney contains information that is needed to generate the inverse map file. The list of barneys lives [here](https://groups.nscl.msu.edu/a1900/archive/barney/list_savesets.php?dir=BeamLines/I%20Line). Follow that link, and find a barney that was created during your run of interest. 
