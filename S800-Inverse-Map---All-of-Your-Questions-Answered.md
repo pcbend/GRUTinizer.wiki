@@ -31,7 +31,7 @@ Whatever_TA = C1_1*(-XFP)^1+C2_1*(-AFP)^1
 
 The second order calculation would look like:
 
-Whatever_TA = FirstOrderCalc + C1_2*(-XFP)^2 + C2_2*(-XFP)*(-AFP) + C3_2*(-AFP^2 + C4_2*(YFP)^2 + C5_2*(YFP)*(BFP) + C6_2*(BFP)^2
+Whatever_TA = FirstOrderCalc + C1_2*(-XFP)^2 + C2_2*(-XFP)*(-AFP) + C3_2*(-AFP)^2 + C4_2*(YFP)^2 + C5_2*(YFP)*(BFP) + C6_2*(BFP)^2
 
 And to higher order you continue in this fashion.
 
