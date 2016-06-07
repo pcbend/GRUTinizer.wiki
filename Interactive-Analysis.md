@@ -12,6 +12,12 @@ To take advantage of these features all one has to do is start GRUTinizer!  They
     
   * **GCanvas** <br>  The most notable difference, is the replacement of the TCanvas with GCanvas.  This replacement is done naturally - no changes from either existing ROOT scripts or GRUTinizer scripts are needed to take advantage of the GCanvas default behavior.  
 
+## Universal Commands
+
+| Key | Action |
+|:-----|:------|
+| **F2** | Show/Hide Editor Tab |
+
 ## TH1 Commands
 |  Key  | Action |
 |:------|:------|
