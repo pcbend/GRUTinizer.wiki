@@ -1,4 +1,4 @@
-This is a placeholder for actual CAESAR documentation that will be written after addback is correctly implemented.
+This is a placeholder for actual CAESAR documentation that will be written some day.
 
 Things that need to be included:
 
