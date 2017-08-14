@@ -12,6 +12,8 @@ The first step is to choose the initial beta (velocity) for the Doppler shift re
 # B. The "Phi" Correction
 In this first step we assume in the Doppler reconstruction that the angle theta used in the reconstruction is aligned with the optical axis. The next step is to calculate the emission angle event-by-event with respect to the particle trajectory at the target location. (This is what Dirk refers to as the "phi" correction).
 
-These first two corrections are the primary corrections that will need to be completed every time one does a Doppler reconstruction. For all following corrections, one should first look for the correlation to determine whether the correction is actually necessary before applying it blindly.
+These first two corrections are the primary corrections that will need to be completed every time one does a Doppler reconstruction. 
+
+**For all following corrections, one should first look for the correlation to determine whether the correction is actually necessary before applying it blindly.**
 
 TO BE COMPLETED.
